@@ -1,0 +1,9 @@
+Aghulor Divine
+22CG031816
+Machine Learning Algorithm Used
+
+Model persistence method used (e.g., Joblib or Pickle)
+
+Live URL - 
+
+Github Repo Link - 
